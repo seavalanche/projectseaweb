@@ -113,6 +113,14 @@
           "en": "",
           "jp": ""
         }
+      },
+      {
+        "src": "characters/mythseavalanche/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
       }
     ],
     "commarts": [
@@ -927,6 +935,14 @@
       {
         "src": "characters/seava/giftarts/by-mia-mafu-20240305.webp",
         "title": "by mia_mafu (5 March 2024)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
+      },
+      {
+        "src": "characters/seava/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
         "caption": {
           "en": "",
           "jp": ""
@@ -1825,6 +1841,14 @@
           "en": "Vesnea is relaxing in a cafe with a cup of hot matcha.",
           "jp": "カフェで抹茶を飲みながらリラックスしているVesnea。"
         }
+      },
+      {
+        "src": "characters/vesnea/artworks/s214-vesnea.webp",
+        "title": "S214 - Vesnea",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
       }
     ],
     "tradearts": [
@@ -2345,8 +2369,8 @@
         }
       },
       {
-        "src": "characters/vesnea/giftarts/",
-        "title": "",
+        "src": "characters/vesnea/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
         "caption": {
           "en": "",
           "jp": ""
@@ -2714,6 +2738,14 @@
           "en": "",
           "jp": ""
         }
+      },
+      {
+        "src": "characters/korazu/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
       }
     ],
     "commarts": [
@@ -2943,6 +2975,14 @@
           "en": "",
           "jp": ""
         }
+      },
+      {
+        "src": "characters/uzakon/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
       }
     ],
     "commarts": [
@@ -3160,6 +3200,14 @@
       {
         "src": "characters/zumiko/giftarts/by-natsuneko-20240930.webp",
         "title": "by Natsuneko (30 September 2024)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
+      },
+      {
+        "src": "characters/zumiko/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
         "caption": {
           "en": "",
           "jp": ""
@@ -3848,6 +3896,14 @@
       {
         "src": "characters/fondan/giftarts/by-super-ex1-20260301.webp",
         "title": "by super_EX1 (1 March 2026)",
+        "caption": {
+          "en": "",
+          "jp": ""
+        }
+      },
+      {
+        "src": "characters/fondan/giftarts/by-super_ex1-20261224.webp",
+        "title": "by super_EX1 (24 December 2026)",
         "caption": {
           "en": "",
           "jp": ""
