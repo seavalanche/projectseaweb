@@ -527,6 +527,24 @@
           "jp": ""
         },
         "hidden": false
+      },
+      {
+        "filename": "c53-_wl.webp",
+        "title": "C53",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "c54-olute_cropped_wl.webp",
+        "title": "C54 - Olute",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
       }
     ]
   },
