@@ -414,7 +414,10 @@
     {
       "src": "s130-spring-serenity.webp",
       "title": "S130 - Spring Serenity",
-      "caption": { "en": "Vesnea in a serene spring setting, surrounded by animals under a cherry blossom tree.", "jp": "桜の木の下で穏やかに春を楽しむVesnea。" }
+      "caption": {
+        "en": "Vesnea in a serene spring setting, surrounded by animals under a cherry blossom tree.",
+        "jp": "桜の木の下で穏やかに春を楽しむVesnea。"
+      }
     },
     {
       "src": "s136-vesnea-optimized.gif",
@@ -445,12 +448,18 @@
     {
       "src": "s184-vesnea.webp",
       "title": "S184 - Vesnea",
-      "caption": { "en": "Vesnea is posing in a very cute way!", "jp": "Vesneaはとてもかわいげにポーズしている！" }
+      "caption": {
+        "en": "Vesnea is posing in a very cute way!",
+        "jp": "Vesneaはとてもかわいげにポーズしている！"
+      }
     },
     {
       "src": "s188-christmas-vesnea.webp",
       "title": "S188 - Christmas Vesnea",
-      "caption": { "en": "Vesnea is in a Christmas Festive vibe!", "jp": "Vesneaはクリスマスのフェスティブな雰囲気！" }
+      "caption": {
+        "en": "Vesnea is in a Christmas Festive vibe!",
+        "jp": "Vesneaはクリスマスのフェスティブな雰囲気！"
+      }
     },
     {
       "src": "s201-vesnea.webp",
@@ -474,6 +483,14 @@
       "caption": {
         "en": "Vesnea is relaxing in a cafe with a cup of hot matcha.",
         "jp": "カフェで抹茶を飲みながらリラックスしているVesnea。"
+      }
+    },
+    {
+      "src": "s214-vesnea.webp",
+      "title": "S214 - Vesnea",
+      "caption": {
+        "en": "",
+        "jp": ""
       }
     }
   ],
@@ -812,8 +829,8 @@
       "caption": { "en": "", "jp": "" }
     },
     {
-      "src": "",
-      "title": "",
+      "src": "by-super_ex1-20261224.webp",
+      "title": "by super_EX1 (24 December 2026)",
       "caption": { "en": "", "jp": "" }
     }
   ],
