@@ -7,7 +7,10 @@ const receivedArtData = [
     charid: "vesnea",
     type: "giftarts",
     details: [
-      { label: "Character", value: "Vesnea" },
+      {
+        label: "Character",
+        value: "Vesnea, Korazu, Uzakon, Zumiko, Seavalanche, Fondan, and Seava",
+      },
       { label: "Artist", value: "super_EX1" },
       { label: "Date", value: "2026-12-24" },
       { label: "Type", value: "Gift art" },
