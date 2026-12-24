@@ -1489,11 +1489,11 @@
     "description": [
       {
         "label": { "en": "Date created:", "jp": "" },
-        "value": { "en": "[ 2020 ]", "jp": "" }
+        "value": { "en": "[ 2020 - 2026 ]", "jp": "" }
       },
       {
         "label": { "en": "Total pieces:", "jp": "" },
-        "value": { "en": " artworks", "jp": "" }
+        "value": { "en": "88 artworks", "jp": "" }
       },
       {
         "label": { "en": "Status:", "jp": "" },
@@ -2150,6 +2150,105 @@
           "en": "",
           "jp": ""
         }
+      },
+      {
+        "filename": "2026-94-glaceon.webp",
+        "title": "2026 - 94 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-95-glaceon.webp",
+        "title": "2026 - 95 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-99-glaceon_originalsize.webp",
+        "title": "2026 - 99 - Glaceon_originalsize",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-102-glaceon.webp",
+        "title": "2026 - 102 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-103-glaceon.webp",
+        "title": "2026 - 103 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-104-glaceon.webp",
+        "title": "2026 - 104 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-106-glaceon.webp",
+        "title": "2026 - 106 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-107-glaceon.webp",
+        "title": "2026 - 107 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-108-glaceon.webp",
+        "title": "2026 - 108 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-108-glaceon_dark.webp",
+        "title": "2026 - 108 - Glaceon_dark",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
+      },
+      {
+        "filename": "2026-109-glaceon.webp",
+        "title": "2026 - 109 - Glaceon",
+        "caption": {
+          "en": "",
+          "jp": ""
+        },
+        "hidden": false
       }
     ]
   },
